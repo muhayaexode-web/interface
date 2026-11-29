@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="barcelone.fr@SD",Match DEPORTIVO  VS BARCELONE
-https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8
+https://ylp.akhbarnewscdn.store/cdn/live3/video-720p50.m3u8
 #EXTINF:-1 tvg-id="France24.fr@French" tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="News",France 24 (1080p)
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="canalplus.fr@SD",CANAL PLUS SK
