@@ -5,6 +5,10 @@ https://ylp.akhbarnewscdn.store/cdn/live3/video-720p50.m3u8
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="canalplus.fr@SD",CANAL PLUS SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="canalplus.fr@SD",CANAL PLUS SK 2
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="canalplus.fr@SD",CANAL PLUS SK 3
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="canalsportplus.fr@SD",CANAL SPORT PLUS SK
 http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 #EXTINF:-1 tvg-id="canalaffiche.fr@SD",CANAL AFFICHE SPORT
